@@ -1,7 +1,7 @@
 #include<stdio.h>   
 #include<conio.h>
    
-main()
+main()  
 {           
                
 int a,b,c,d,e,f;   
