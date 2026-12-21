@@ -5,7 +5,7 @@ main()
 {           
                
 int a,b,c,d,e,f;   
-clrscr();
+clrscr();   
 printf("\nEnter 1st Number ");          
 scanf("\n%d",&a);       
 printf("\nEnter 2nd Number ");       
